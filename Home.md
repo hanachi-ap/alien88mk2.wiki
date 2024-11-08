@@ -12,5 +12,7 @@ Welcome to the alien88mk2 wiki!
 ## Firmware
  - [Firmware source code](https://github.com/hanachi-ap/kbd_firmware/tree/main/qmk_firmware/keyboards/hanachi_ap/)
 
+ ‐ [Firmware binaly](https://github.com/hanachi-ap/kbd_firmware/tree/main/binary/alien88_mk2_via.uf2)
+
 ## Resources
   - Please hold on for a moment regarding this information.
