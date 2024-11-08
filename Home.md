@@ -1,5 +1,6 @@
 Welcome to the alien88mk2 wiki!
    <img src="doc/img/a88-photo1.jpg" alt="img" title="ALIEN88 : Self-made Mechanical Keyboard" width=700>
+<img src="https://github.com/user-attachments/assets/5ac9781c-ad10-4f5e-a448-822d62ab4091" width="50%">
 
 ## Documents
 
