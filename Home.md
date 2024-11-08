@@ -3,7 +3,7 @@ Welcome to the alien88mk2 wiki!
 
 ## Documents
 
- - [About ALIEN88 Mk-II](doc/index.md) (In Japanse article)
+ - [About ALIEN88 Mk‐II](In Japanse article)
  - [Installation Guide](doc/installation_guide.md)
  - [User's Guide](doc/users_guide.md)
 
