@@ -4,7 +4,7 @@ Welcome to the alien88mk2 wiki!
 ## Documents
 
  - [About ALIEN88 Mk‐II](https://github.com/hanachi-ap/alien88mk2/wiki/About-ALIEN88-Mk%E2%80%90II)  (In Japanse article)
- - [Installation Guide](doc/installation_guide.md)
+ - [Installation Guide](Installation-Guide)
  - [User's Guide](doc/users_guide.md)
 
 
