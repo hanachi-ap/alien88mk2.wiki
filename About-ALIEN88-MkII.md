@@ -1,6 +1,6 @@
 # ALIEN88 Mk-IIについて
+<img src="fig/A88M2-14.jpg" >
 
-![A88M2-14](https://github.com/user-attachments/assets/6f633dea-4259-4072-b059-d481e7886814)
 
 「ALIEN88 Mk-II」は、PC用の高性能メカニカルキーボードです。ゲーミングシーンやオフィスでの作業、趣味の用途など、幅広いニーズに対応できるよう設計されています。
 
