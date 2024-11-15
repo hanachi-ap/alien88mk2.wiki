@@ -11,6 +11,7 @@
    https://shop.yushakobo.jp/products/2141?variant=46881135886567
 
 - 少しの加工で取り付けられるノブ
+
   ロープロファイル向けではないので軸の形状が異なりますが、ノブ側の穴を一部カッターなどで削ることで取り付けられます。
 
   https://shop.yushakobo.jp/products/3730
