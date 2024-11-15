@@ -4,8 +4,8 @@ Installation Guide
 
 
 - [ALIEN88 Mk-II Installation Guide](#alien88-mk-ii-installation-guide)
-  - [きっと同梱物の確認](#きっと同梱物の確認)
-  - [Required parts](#required-parts)
+  - [キット同梱物の確認](#キット同梱物の確認)
+  - [キット以外に必要なパーツの準備](#キット以外に必要なパーツの準備)
   - [Required tools](#required-tools)
   - [1.Assemble the body](#1assemble-the-body)
   - [3. Assemble Stabilizers](#3-assemble-stabilizers)
@@ -15,9 +15,10 @@ Installation Guide
     - [5-2 Test Matrix](#5-2-test-matrix)
   - [Trouble-shooting](#trouble-shooting)
 
-## きっと同梱物の確認
+## キット同梱物の確認
 
 自作キットを入手したらまず同梱物の確認を行ってください
+
 |パーツ| 数量|
 | ------------- | ------------- |
 | メインインボード(PCB)  | 1枚 |
@@ -32,9 +33,7 @@ Installation Guide
 |スタビライザ用スペーサ 4種  |計10枚|
 
 
-
-
-## Required parts
+## キット以外に必要なパーツの準備
 キット以外に必要となる部品を準備します。
 
 
