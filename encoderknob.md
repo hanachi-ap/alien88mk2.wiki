@@ -19,6 +19,6 @@
 
 - 未検証だが仕様上は取り付けられるノブ
 
-   もし実装が確認できたらレポートをお寄せください
+   もし実装の可否が確認できたらレポートをお寄せください
 
    https://shop.dailycraft.jp/products/encoder_lowprofile_knob
