@@ -17,7 +17,8 @@
 
   商品イメージ写真で用いているのはこのタイプとなります
 
-- 未検証だが使用上は取り付けられるノブ
+- 未検証だが仕様上は取り付けられるノブ
+
    もし実装が確認できたらレポートをお寄せください
 
    https://shop.dailycraft.jp/products/encoder_lowprofile_knob
