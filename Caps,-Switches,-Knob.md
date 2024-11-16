@@ -9,19 +9,19 @@ ALIEN88は 19mmx18mmピッチのChoc v1キーキャップに適合します。
 
 ChocFox CFXシリーズ キーキャップは2024年秋時点で、[遊舎工房](https://shop.yushakobo.jp/)  または [TALPKEYBOAD](https://talpkeyboard.net/)から購入できます。
 
-‐ [TALP KEYBOARD CATEGORY CFX (ChocV1) キーキャップ](https://talpkeyboard.net/?category_id=638d75c18da73b0695940f48)
-- [遊舎工房 ChocFox Legends Keycap Set](https://shop.yushakobo.jp/products/6143)
-- [遊舎工房 ChocFox CFX BoW Keycap Set](https://shop.yushakobo.jp/products/8948)
+* [TALP KEYBOARD CATEGORY CFX (ChocV1) キーキャップ](https://talpkeyboard.net/?category_id=638d75c18da73b0695940f48)
+* [遊舎工房 ChocFox Legends Keycap Set](https://shop.yushakobo.jp/products/6143)
+* [遊舎工房 ChocFox CFX BoW Keycap Set](https://shop.yushakobo.jp/products/8948)
 
 ##  キースイッチ
 
 キースイッチはChoc v1互換品から選択してください。
 
-‐ [TALP KEYBOARD Kailh Choc Linear(リニア)](https://talpkeyboard.net/?category_id=638b0e4618324e3c19f56b88)
-‐ [TALP KEYBOARD Kailh Choc Tactile(タクタイル)](https://talpkeyboard.net/?category_id=640c24a9c42deb25a1cfd8db)
-‐ [TALP KEYBOARD Kailh Choc Silent Linear(静音リニア)](https://talpkeyboard.net/?category_id=66a0560552c008002fdbfd8f)
-‐ [TALP KEYBOARDKailh Choc Silent Tactile(静音タクタイル)](https://talpkeyboard.net/?category_id=66a05623d9523002e961dee2)
-- [遊舎工房 Choc v1 ロープロファイルスイッチ](https://shop.yushakobo.jp/collections/all-switches/Kailh-Choc-V1%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81)
+* [TALP KEYBOARD Kailh Choc Linear(リニア)](https://talpkeyboard.net/?category_id=638b0e4618324e3c19f56b88)
+* [TALP KEYBOARD Kailh Choc Tactile(タクタイル)](https://talpkeyboard.net/?category_id=640c24a9c42deb25a1cfd8db)
+* [TALP KEYBOARD Kailh Choc Silent Linear(静音リニア)](https://talpkeyboard.net/?category_id=66a0560552c008002fdbfd8f)
+* [TALP KEYBOARDKailh Choc Silent Tactile(静音タクタイル)](https://talpkeyboard.net/?category_id=66a05623d9523002e961dee2)
+* [遊舎工房 Choc v1 ロープロファイルスイッチ](https://shop.yushakobo.jp/collections/all-switches/Kailh-Choc-V1%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81)
 
 # ロータリーエンコーダ・ノブ
 
