@@ -68,10 +68,9 @@ Installation Guide
 スイッチソケットをPCBの裏面にはんだ付けします。 
 (はんだ付け済のキットを利用している場合は、このはんだ付け作業は不要です)
 
+  <img src="fig/fig-30.png" alt="img" title="Install 91 switch sockets" width=500>
 
   <img src="fig/fig-29.png" alt="img" title="Install switch sockets" width=500>
-
-  <img src="fig/fig-30.png" alt="img" title="Install 91 switch sockets" width=500>
 
 ロータリーエンコーダはPCBの表側から取り付け裏側からはんだ付けします。
 
