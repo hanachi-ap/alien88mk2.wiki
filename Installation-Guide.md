@@ -90,7 +90,8 @@ Installation Guide
    
     ボトムプレートの裏側から 短い方のネジ(3.0mm)を使い、表側にスペーサが来るように取り付けます。
     下図を参照してプレートの表裏に注意してください。
-     <img src="fig/fig-24.jpg" alt="img" title="Assemble the body" width=500>
+
+    <img src="fig/fig-24.jpg" alt="img" title="Assemble the body" width=500>
   
 
 3. ボトムプレートの上に、メインボード、トッププレートの順に重ねてネジ止めします。
@@ -194,7 +195,8 @@ Installation Guide
      スイッチをキーボードに乗せるときピンが折れているかもしれません。キーが反応しないトラブルのほとんどはこれが原因です。一度スイッチを取り外して確認して下さい。
       
      もしピンが折れていたらラジオペンチを使ってそっと伸ばしてから再び取り付けて下さい。
-        <img src="fig/fig-26.jpg" alt="img"  width=300> 折れてしまったピンの例
+        <img src="fig/fig-26.jpg" alt="img"  width=300> 
+        折れてしまったピンの例
 
    - 原因2: スイッチソケットのハンダ不良
 
