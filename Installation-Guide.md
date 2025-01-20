@@ -75,6 +75,10 @@ Installation Guide
 
 ロータリーエンコーダはPCBの表側から取り付け裏側からはんだ付けします。
 
+  <img src="fig/fig-32.jpg" alt="img" title="Install encoder" width=230>
+  <img src="fig/fig-33.jpg" alt="img" title="Install encoder" width=230>
+
+  キットに同梱されるロープロファイル用エンコーダーはプッシュスイッチ用2足は実装されていません。お好みに応じてプッシュ対応のAlps EC12シリーズ互換のものを使用することもできます。
 
 ----
 
