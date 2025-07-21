@@ -25,7 +25,6 @@ Installation Guide
 | メインインボード(PCB)  | 1枚 |  <img src="fig/fig-3.jpg" width=200 > |
 | アクリル製トッププレート |1枚 |  <img src="fig/fig-2.jpg" width=200 > |
 | アクリル製ボトムプレート   |1枚 |  <img src="fig/fig-1.jpg" width=200 > |
-|Chock v1用2Uスタビライザー|5組|  <img src="fig/fig-19.jpg" width=200 > |
 |タビライザアタッチメント(2U→3U変換) <br>切り離して使用|4個|<img src="fig/fig-17.jpg" width=200 > |
 |スタビライザ用スペーサ 4種 <br> 大x2組、小x3組 |計10枚|<img src="fig/fig-18.jpg" width=200 > |
 |スペーサー M2 3mm |9個|  |
@@ -42,6 +41,7 @@ Installation Guide
 | ------------- | ------------- |
 |Chocスイッチソケット  |90個|  (ハンダが必要なキットのみ) |
 |ロープロ ロータリーエンコーダー  |1個| (ハンダが必要なキットのみ) |
+|Chock v1用2Uスタビライザー|5組|  <img src="fig/fig-19.jpg" width=200 > |
 |ゴム足  |6個| |
 | Choc v1 ロープロファイルスイッチ | 90個 |
 | Choc v1 用キーキャップ  |1セット ※1 |
